@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Cloud Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>📚 Mini Cloud Library</h1>
+            <p>Your digital library, available anytime</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Explore Our Books</h2>
+            <p>Discover and download your favourite learning materials.</p>
+        </section>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search books by title..."
+            >
+            <button id="searchButton">Search</button>
+            <button id="showAllButton" class="secondary-button">Show All</button>
+        </section>
+
+        <p id="statusMessage" class="status-message">
+            Loading books...
+        </p>
+
+        <section id="bookContainer" class="book-container">
+            <!-- Book cards will appear here -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Mini Cloud Library | Powered by AWS Cloud Services</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
